@@ -1,0 +1,48 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+}
+
+input {
+  outline: none;
+}
+ul,
+ol {
+  list-style: none;
+}
+
+button {
+  border: none;
+}
+
+html {
+  height: 100%;
+}
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+}
+.container {
+  width: 100%;
+  max-width: 1412px;
+  margin: 0 auto;
+}
+/* header styles */
+header {
+  height: 100vh;
+  background-image: url("../imgs/png/bg.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+/* main */
+main {
+  flex-grow: 1;
+}
